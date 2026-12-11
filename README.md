@@ -87,11 +87,11 @@ Checks: data order and integrity, no overflow, no underflow, all written words r
 
 Fill and drain (Test 2): `wfull` asserts at 16 words, `rempty` deasserts a few read-clock cycles after the first write, and `errors` stays at 0.
 
-![Fill and drain waveform](docs/waveform_fill_drain.png)
+![Fill and drain waveform](waveform_fill_drain.png)
 
 End of run: 6,164 words compared, 0 errors, max occupancy 16.
 
-![End of run waveform](docs/waveform_end_of_run.png)
+![End of run waveform](waveform_end_of_run.png)
 
 ### Run the simulation
 
@@ -108,7 +108,7 @@ End of run: 6,164 words compared, 0 errors, max occupancy 16.
 | Slice registers | 40 |
 | Block RAM | 0 |
 
-![Utilization](docs/utilization.png)
+![Utilization](utilization.png)
 
 > Timing was not constrained in this implementation, so no timing or frequency results are reported. Verification is functional, in simulation.
 
