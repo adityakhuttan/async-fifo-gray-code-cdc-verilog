@@ -32,7 +32,7 @@ A parameterized asynchronous FIFO in Verilog with independent read and write clo
 ## Repository layout
 
 ```
-async-fifo-gray-cdc/
+async-fifo-gray-cdc-verilog/
 ├── rtl/
 │   └── async_fifo.v
 ├── tb/
